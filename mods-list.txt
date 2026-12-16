@@ -1,0 +1,17 @@
+﻿DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar
+epic-terrain_compatible-1.0.3.jar
+ferritecore-7.0.3-neoforge.jar
+iceandfire-neoforge-2.1.13-beta.17-1.21.1.jar
+iris-neoforge-1.8.14-beta.1+mc1.21.1.jar
+Jade-1.21.1-NeoForge-15.11.0.jar
+jei-1.21.1-neoforge-19.27.0.346.jar
+millenaire-9.1.1.jar
+modernfix-neoforge-5.28.0+mc1.21.1.jar
+MouseTweaks-neoforge-mc1.21-2.26.1.jar
+Rampart-neoforge-1.1.0+1.21.1.jar
+sodium_dynamic_lights-2.0.1+1.21.1-neoforge.jar
+sodium_options_api-2.0.0+1.21.1-neoforge.jar
+sodium-neoforge-0.8.13+mc1.21.1.jar
+txnilib-2.1.0+1.21.1-neoforge.jar
+worldgenfeaturefix-neoforge-1.21-1.0.1.jar
+xaerominimap-neoforge-1.21.1-26.6.0.jar

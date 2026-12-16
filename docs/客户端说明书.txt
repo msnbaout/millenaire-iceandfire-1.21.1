@@ -1,0 +1,104 @@
+========================================================================
+  客户端说明书 —— 千年村庄 × 冰火传说
+  Minecraft 1.21.1 / NeoForge 21.1.235 / Java 21
+========================================================================
+
+【一、准备】
+- Java 21（命令行 java -version 应显示 21.x）
+- 启动器：HMCL（建议较新版本）
+- 只需要一个文件：千年村庄x冰火传说-1.21.1-客户端整合包.mrpack
+
+【二、安装方式 A：拖进 HMCL（推荐）】
+1. 打开 HMCL
+2. 把 千年村庄x冰火传说-1.21.1-客户端整合包.mrpack 拖进 HMCL 窗口
+   （或：HMCL 主界面 → 安装整合包 → 选择该文件）
+3. 输入整合包名称，点确定
+4. HMCL 会自动安装：
+     Minecraft 1.21.1
+     NeoForge 21.1.235
+     17 个模组（3 个核心 + 2 个性能 + 2 个地形 + 10 个客户端辅助及前置，见下方清单）
+5. 下载慢：HMCL 设置 → 下载 → 下载源改成 BMCLAPI
+6. 安装完成后在版本列表启动该整合包
+
+【三、安装方式 B：手动安装（备用）】
+1. 用 HMCL 安装 Minecraft 1.21.1
+2. 同一版本再安装 NeoForge 21.1.235
+3. 解压 客户端mods-手动安装（冰火版）.zip，把里面 mods、config 文件夹和 options.txt
+   放进该版本的根目录（HMCL 版本菜单里可打开版本文件夹）
+4. 启动该版本
+
+【四、模组说明与版本要求】
+核心 3 个（服务端和客户端必须完全一致）：
+  millenaire-9.1.1.jar
+  iceandfire-neoforge-2.1.13-beta.17-1.21.1.jar
+  Rampart-neoforge-1.1.0+1.21.1.jar
+性能 2 个（服务端和客户端都有）：
+  ferritecore-7.0.3-neoforge.jar
+  modernfix-neoforge-5.28.0+mc1.21.1.jar
+地形 2 个（服务端和客户端必须完全一致）：
+  epic-terrain_compatible-1.0.3.jar               史诗地形（兼容版）
+  worldgenfeaturefix-neoforge-1.21-1.0.1.jar      史诗地形前置
+客户端辅助/前置 10 个（客户端需要；其中 DH/Jade 服务端也可选装）：
+  sodium-neoforge-0.8.13+mc1.21.1.jar             帧数优化
+  sodium_dynamic_lights-2.0.1+1.21.1-neoforge.jar 动态光源
+  sodium_options_api-2.0.0+1.21.1-neoforge.jar    动态光源前置
+  txnilib-2.1.0+1.21.1-neoforge.jar               动态光源前置
+  jei-1.21.1-neoforge-19.27.0.346.jar             合成表查询
+  xaerominimap-neoforge-1.21.1-26.6.0.jar         小地图
+  MouseTweaks-neoforge-mc1.21-2.26.1.jar          鼠标整理物品
+  iris-neoforge-1.8.14-beta.1+mc1.21.1.jar        光影加载器（Iris）
+  DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar 地平线（远景 LOD）
+  Jade-1.21.1-NeoForge-15.11.0.jar                方块/实体信息显示
+版本注意：
+- Sodium 必须用 0.8.13（0.8.14/0.8.15 要求 NeoForge 21.1.238+/21.1.262+，当前 21.1.235 不兼容）
+- JEI 必须用 19.27.0.346（19.76.x 要求 NeoForge 21.1.238+，当前不兼容）
+- 整合包内已经是选好的兼容版本，不要自己升级这几个模组
+- 不要加 geckoanimfix、trinketsandbaubles（与冰火移植版不兼容）
+- 不要装旧版“龙之生存”的整合包（已废弃），不能混用
+- 不要随意加/删模组，否则会提示 mod list mismatch 进不去
+
+【光影：Complementary Reimagined】
+- 客户端已带 Iris 1.8.14-beta.1（光影加载器，beta 版；只装在客户端）
+- 光影包：Complementary Shaders - Reimagined r5.10.1（简称 Complementary Reimagined）
+- mrpack 会通过 Modrinth 的下载地址自动把光影包取到 shaderpacks\ 文件夹，
+  并把 Iris 配置成默认使用它；如果启动器没下载成功，手动在 Modrinth 下载
+  “Complementary Shaders - Reimagined”，把 zip 放进客户端版本目录的 shaderpacks\（不要解压）
+- 如果光影没有自动启用：选项 → 视频设置 → 光影 → 选择 Complementary Reimagined
+- 客户端已包含地平线配置（160 区块 LOD）；如果出现卡顿可在视频设置里降低 LOD 半径
+- 注意：光影只吃显卡、只影响客户端；服务端不用装
+- 如果和动态光源（Sodium Dynamic Lights）冲突，关掉动态光源即可
+- 版权说明：Complementary Shaders - Reimagined 归 Complementary Development 所有，
+  本整合包通过 Modrinth 系统引用，未修改其内容
+
+【五、进服】
+1. 先让服主开服（服务端窗口出现 Done (xx 秒)!）
+2. 游戏内 → 多人游戏 → 添加服务器
+3. 服务器地址填：服主给的 IP:25565
+   - 同一 WiFi：服主的局域网 IPv4:25565（如 192.168.1.100:25565）
+   - 异地：公网 IP/穿透地址:25565
+4. 点完成 → 加入服务器
+
+【六、发给同学】
+- 只发 千年村庄x冰火传说-1.21.1-客户端整合包.mrpack 这一个文件即可（约 73MB）
+- 同学按方式 A 拖进 HMCL 即可
+- 不要只发 mods 文件夹，容易漏装 NeoForge/用错版本
+
+【七、常见问题】
+- 提示缺少模组 / mod list mismatch：客户端核心模组或 NeoForge 版本不对，
+  用 .mrpack 重新安装一次
+- 提示 You are not white-listed：服主开了白名单，让服主 /whitelist add 你的名字
+- 连不上：确认服务端已开服、IP 和端口正确、防火墙放行；同 WiFi 用局域网 IP
+- HMCL 下载慢：设置 → 下载 → 下载源 BMCLAPI
+- 启动报 Java 版本不对：安装 Java 21 并在 HMCL 里选对 Java
+- 进游戏卡顿：本包已带 Sodium + 动态光源 + Iris + Complementary Reimagined；
+  显卡带不动就在光影设置里关掉光影，或降低光影预设
+- 客户端崩溃：看该版本目录下 logs\latest.log、crash-reports\ 最新文件，发给服主
+- 终端/启动器缓存问题：可以删除该版本的 mods 里旧 jar 后重新用 .mrpack 装
+
+【八、卸载/重装】
+- 卸载：HMCL 里删除该版本即可（存档如保存在该版本下会一起删除，先备份）
+- 重装：重新把 .mrpack 拖进 HMCL，或按方式 B 手动装
+- 建议把客户端版本、mods 文件夹保留一份，方便重装
+
+【九、进入游戏后的指引】
+- 怎么玩、龙在哪里、村庄怎么交易、怎么驯龙：看 游玩说明书.txt
