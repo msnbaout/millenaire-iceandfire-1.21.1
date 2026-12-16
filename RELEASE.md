@@ -4,8 +4,8 @@
 
 ## 下载
 
-- `千年村庄x冰火传说-1.21.1-客户端整合包.mrpack`（推荐，HMCL 直接导入）
-- `客户端mods-手动安装（冰火版）.zip`（备用）
+- `millenaire-iceandfire-1.21.1-client-1.4.1.mrpack`（推荐，HMCL 直接导入）
+- `millenaire-iceandfire-1.21.1-manual-1.4.1.zip`（备用）
 
 ## 本版本内容
 

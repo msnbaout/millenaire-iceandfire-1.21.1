@@ -7,9 +7,9 @@ Minecraft 1.21.1 · NeoForge 21.1.235 · Java 21
 ## 下载
 
 - **推荐：** [最新 Release](https://github.com/msnbaout/millenaire-iceandfire-1.21.1/releases/latest)
-  - 下载 `千年村庄x冰火传说-1.21.1-客户端整合包.mrpack`
+  - 下载 `millenaire-iceandfire-1.21.1-client-1.4.1.mrpack`
 - **手动安装备用：**
-  - 下载 `客户端mods-手动安装（冰火版）.zip`
+  - 下载 `millenaire-iceandfire-1.21.1-manual-1.4.1.zip`
 - **文档：**
   - [客户端说明书](docs/客户端说明书.txt)
   - [游玩说明书](docs/游玩说明书.txt)
@@ -66,13 +66,13 @@ Minecraft 1.21.1 · NeoForge 21.1.235 · Java 21
 
 ## 文件校验
 
-`千年村庄x冰火传说-1.21.1-客户端整合包.mrpack`
+`millenaire-iceandfire-1.21.1-client-1.4.1.mrpack`
 
 ```text
 SHA-256: 028045cf60dfd81dc0315403fb4d50faaa40305e01ab5d64acfc8af78316ba38
 ```
 
-`客户端mods-手动安装（冰火版）.zip`
+`millenaire-iceandfire-1.21.1-manual-1.4.1.zip`
 
 ```text
 SHA-256: 6779708f70f06eff0ac3e4cd9df9c0f28ad243200bdade894395782266f7f0a2
