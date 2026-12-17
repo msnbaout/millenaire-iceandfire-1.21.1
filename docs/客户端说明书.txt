@@ -5,7 +5,7 @@
 
 【一、准备】
 - Java 21（命令行 java -version 应显示 21.x）
-- 启动器：HMCL（建议较新版本）
+- 启动器：HMCL 3.16.4（整合包内置的 ZGC 配置按这个版本的格式生成）
 - 只需要一个文件：千年村庄x冰火传说-1.21.1-客户端整合包.mrpack
 
 【二、安装方式 A：拖进 HMCL（推荐）】
@@ -19,12 +19,15 @@
      17 个模组（3 个核心 + 2 个性能 + 2 个地形 + 10 个客户端辅助及前置，见下方清单）
 5. 下载慢：HMCL 设置 → 下载 → 下载源改成 BMCLAPI
 6. 安装完成后在版本列表启动该整合包
+7. 整合包已经内置 HMCL 实例 JVM 配置，导入后会自动启用 ZGC；
+   如果版本设置里没有看到 ZGC，可以按“常见问题”的手动方法添加
 
 【三、安装方式 B：手动安装（备用）】
 1. 用 HMCL 安装 Minecraft 1.21.1
 2. 同一版本再安装 NeoForge 21.1.235
-3. 解压 客户端mods-手动安装（冰火版）.zip，把里面 mods、config 文件夹和 options.txt
-   放进该版本的根目录（HMCL 版本菜单里可打开版本文件夹）
+3. 解压 客户端mods-手动安装（冰火版）.zip，把里面 mods、config、.hmcl 文件夹和
+   options.txt 放进该版本的根目录（HMCL 版本菜单里可打开版本文件夹；
+   .hmcl 是隐藏文件夹，Windows 需要开启“显示隐藏的项目”）
 4. 启动该版本
 
 【四、模组说明与版本要求】
@@ -84,7 +87,7 @@
 【六、发给同学】
 - 只发 千年村庄x冰火传说-1.21.1-客户端整合包.mrpack 这一个文件即可（约 73MB）
 - 在线下载地址：https://github.com/msnbaout/millenaire-iceandfire-1.21.1/releases/latest
-- 同学按方式 A 拖进 HMCL 即可
+- 同学按方式 A 拖进 HMCL 3.16.4 即可，导入后会自动带上 ZGC 配置
 - 不要只发 mods 文件夹，容易漏装 NeoForge/用错版本
 
 【七、常见问题】
@@ -96,9 +99,9 @@
 - 启动报 Java 版本不对：安装 Java 21 并在 HMCL 里选对 Java
 - 进游戏卡顿：本包已带 Sodium + 动态光源 + Iris + Complementary Reimagined；
   显卡带不动就在光影设置里关掉光影，或降低光影预设
-- 客户端启动参数建议使用 ZGC（Java 21）：
+- 客户端启动参数已内置为 ZGC（Java 21）；如果自动配置没有生效，可以在 HMCL
+  该版本的 JVM 参数里关闭“自动优化 JVM 参数”，再填入：
   -XX:+UnlockExperimentalVMOptions -XX:+UseZGC -XX:+ZGenerational
-  HMCL 里需要关闭自动优化 JVM 参数，再填入这组参数
 - 客户端崩溃：看该版本目录下 logs\latest.log、crash-reports\ 最新文件，发给服主
 - 终端/启动器缓存问题：可以删除该版本的 mods 里旧 jar 后重新用 .mrpack 装
 

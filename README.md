@@ -7,15 +7,15 @@ Minecraft 1.21.1 · NeoForge 21.1.235 · Java 21
 ## 下载
 
 - **推荐：** [最新 Release](https://github.com/msnbaout/millenaire-iceandfire-1.21.1/releases/latest)
-  - 下载 `millenaire-iceandfire-1.21.1-client-1.4.1.mrpack`
+  - 下载 `millenaire-iceandfire-1.21.1-client-1.4.2.mrpack`
 - **手动安装备用：**
-  - 下载 `millenaire-iceandfire-1.21.1-manual-1.4.1.zip`
+  - 下载 `millenaire-iceandfire-1.21.1-manual-1.4.2.zip`
 - **文档：**
   - [客户端说明书](docs/客户端说明书.txt)
   - [游玩说明书](docs/游玩说明书.txt)
   - [模组清单](mods-list.txt)
 
-当前版本：**1.4.1**  
+当前版本：**1.4.2**  
 客户端模组数量：**17**
 
 ## 安装
@@ -26,11 +26,13 @@ Minecraft 1.21.1 · NeoForge 21.1.235 · Java 21
 2. 把 `.mrpack` 拖进 HMCL 窗口，或从“安装整合包”选择它。
 3. 启动安装好的版本。
 
+整合包内置了 HMCL 实例 JVM 配置，使用 **HMCL 3.16.4** 导入后会自动启用 ZGC，不需要手动填参数。
+
 ### 方式 B：手动安装
 
 1. 用 HMCL 安装 Minecraft 1.21.1。
 2. 安装 NeoForge 21.1.235。
-3. 解压手动安装包，把 `mods`、`config` 文件夹和 `options.txt` 放到版本目录。
+3. 解压手动安装包，把 `mods`、`config`、`.hmcl` 文件夹和 `options.txt` 放到版本目录。
 4. 启动游戏。
 
 ## 包含内容
@@ -56,6 +58,10 @@ Minecraft 1.21.1 · NeoForge 21.1.235 · Java 21
 
 ## 版本
 
+- **1.4.2**
+  - 整合包内置 HMCL 实例配置，自动启用 ZGC
+  - 需要 HMCL 3.16.4；自动配置不生效时可按说明书手动设置
+  - 手动安装包同步包含 `.hmcl` 配置
 - **1.4.1**
   - 加入 Jade 1.21.1 NeoForge 15.11.0
   - 加入 DH 路径修复配置 `serverFolderNameMode = "IP_ONLY"`
@@ -66,20 +72,20 @@ Minecraft 1.21.1 · NeoForge 21.1.235 · Java 21
 
 ## 文件校验
 
-`millenaire-iceandfire-1.21.1-client-1.4.1.mrpack`
+`millenaire-iceandfire-1.21.1-client-1.4.2.mrpack`
 
 ```text
-SHA-256: 028045cf60dfd81dc0315403fb4d50faaa40305e01ab5d64acfc8af78316ba38
+SHA-256: 3112d683cfa0ba7e3bd2af6f9daa70524af810cb6db2c79d996a527db517d973
 ```
 
-`millenaire-iceandfire-1.21.1-manual-1.4.1.zip`
+`millenaire-iceandfire-1.21.1-manual-1.4.2.zip`
 
 ```text
-SHA-256: 6779708f70f06eff0ac3e4cd9df9c0f28ad243200bdade894395782266f7f0a2
+SHA-256: f8f55a02decd4553e0c0aa96baa82193cc558155140e8549458d8b6bb49159ad
 ```
 
 ## 性能建议
 
-- 客户端建议用 Java 21 的 ZGC：-XX:+UnlockExperimentalVMOptions -XX:+UseZGC -XX:+ZGenerational，并关闭 HMCL 自动优化 JVM 参数。
+- 整合包已内置 HMCL 的 ZGC 配置（`.hmcl/config/instance-game-settings.json`）；HMCL 3.16.4 导入后自动生效，同时关闭 HMCL 自动优化 JVM 参数。
 - 双人时如果帧数下降，先按 F3 看 FPS 和 ping；画面掉帧优先降低光影或客户端 DH 半径。
 - 服务端 TPS 可用 /neoforge tps 查看。
