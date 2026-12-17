@@ -93,3 +93,20 @@ SHA-256: f8f55a02decd4553e0c0aa96baa82193cc558155140e8549458d8b6bb49159ad
 - 整合包已内置 HMCL 的 ZGC 配置（`.hmcl/config/instance-game-settings.json`）；HMCL 3.16.4 导入后自动生效，同时关闭 HMCL 自动优化 JVM 参数。
 - 双人时如果帧数下降，先按 F3 看 FPS 和 ping；画面掉帧优先降低光影或客户端 DH 半径。
 - 服务端 TPS 可用 /neoforge tps 查看。
+
+## 自动 ZGC 兼容性
+
+| 启动器 | 自动 ZGC | 说明 |
+|---|---|---|
+| HMCL 3.16.4 | 已验证 | 当前整合包按此版本导入验证 |
+| HMCL 3.17.3 | 同一实例配置格式 | 正常情况下同样自动读取；如导入有问题，改用 3.16.4 |
+| HMCL 3.18.0.370 | 不建议 | 这是预发布版，之前出现过无法识别本整合包的问题 |
+| PCL2 / Prism / MultiMC / 官方启动器 | 不支持自动 | 这些启动器不会读取 `.hmcl` 配置，需要在实例 JVM 参数里手动填写 |
+
+手动 JVM 参数：
+
+```text
+-XX:+UnlockExperimentalVMOptions -XX:+UseZGC -XX:+ZGenerational
+```
+
+并关闭启动器的自动优化 JVM 参数。
