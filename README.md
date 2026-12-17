@@ -77,3 +77,9 @@ SHA-256: 028045cf60dfd81dc0315403fb4d50faaa40305e01ab5d64acfc8af78316ba38
 ```text
 SHA-256: 6779708f70f06eff0ac3e4cd9df9c0f28ad243200bdade894395782266f7f0a2
 ```
+
+## 性能建议
+
+- 客户端建议用 Java 21 的 ZGC：-XX:+UnlockExperimentalVMOptions -XX:+UseZGC -XX:+ZGenerational，并关闭 HMCL 自动优化 JVM 参数。
+- 双人时如果帧数下降，先按 F3 看 FPS 和 ping；画面掉帧优先降低光影或客户端 DH 半径。
+- 服务端 TPS 可用 /neoforge tps 查看。

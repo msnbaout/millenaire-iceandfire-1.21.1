@@ -49,6 +49,9 @@
   iris-neoforge-1.8.14-beta.1+mc1.21.1.jar        光影加载器（Iris）
   DistantHorizons-3.4.1-1.21.1-fabric-neoforge.jar 地平线（远景 LOD）
   Jade-1.21.1-NeoForge-15.11.0.jar                方块/实体信息显示
+服务端专用（客户端不需要装，装了也不会影响进入）：
+  skinrestorer-2.11.1+1.21-neoforge.jar           玩家皮肤
+  key-8.1.jar                                      玩家箱子锁
 版本注意：
 - Sodium 必须用 0.8.13（0.8.14/0.8.15 要求 NeoForge 21.1.238+/21.1.262+，当前 21.1.235 不兼容）
 - JEI 必须用 19.27.0.346（19.76.x 要求 NeoForge 21.1.238+，当前不兼容）
@@ -80,6 +83,7 @@
 
 【六、发给同学】
 - 只发 千年村庄x冰火传说-1.21.1-客户端整合包.mrpack 这一个文件即可（约 73MB）
+- 在线下载地址：https://github.com/msnbaout/millenaire-iceandfire-1.21.1/releases/latest
 - 同学按方式 A 拖进 HMCL 即可
 - 不要只发 mods 文件夹，容易漏装 NeoForge/用错版本
 
@@ -92,6 +96,9 @@
 - 启动报 Java 版本不对：安装 Java 21 并在 HMCL 里选对 Java
 - 进游戏卡顿：本包已带 Sodium + 动态光源 + Iris + Complementary Reimagined；
   显卡带不动就在光影设置里关掉光影，或降低光影预设
+- 客户端启动参数建议使用 ZGC（Java 21）：
+  -XX:+UnlockExperimentalVMOptions -XX:+UseZGC -XX:+ZGenerational
+  HMCL 里需要关闭自动优化 JVM 参数，再填入这组参数
 - 客户端崩溃：看该版本目录下 logs\latest.log、crash-reports\ 最新文件，发给服主
 - 终端/启动器缓存问题：可以删除该版本的 mods 里旧 jar 后重新用 .mrpack 装
 
