@@ -28,6 +28,10 @@ Minecraft 1.21.1 · NeoForge 21.1.235 · Java 21
 
 整合包内置了 HMCL 实例 JVM 配置，使用 **HMCL 3.16.4** 导入后会自动启用 ZGC，不需要手动填参数。
 
+HMCL 3.16.4 下载：https://github.com/HMCL-dev/HMCL/releases/tag/v3.16.4
+
+> 不要使用 `3.18.0.370` 这类预发布版导入本包；之前该版本出现过无法识别 `.mrpack` 的问题。
+
 ### 方式 B：手动安装
 
 1. 用 HMCL 安装 Minecraft 1.21.1。

@@ -6,6 +6,8 @@
 【一、准备】
 - Java 21（命令行 java -version 应显示 21.x）
 - 启动器：HMCL 3.16.4（整合包内置的 ZGC 配置按这个版本的格式生成）
+  下载：https://github.com/HMCL-dev/HMCL/releases/tag/v3.16.4
+  不要用 3.18.0.370 预发布版导入本整合包
 - 只需要一个文件：千年村庄x冰火传说-1.21.1-客户端整合包.mrpack
 
 【二、安装方式 A：拖进 HMCL（推荐）】

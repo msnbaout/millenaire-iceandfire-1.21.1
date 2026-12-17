@@ -13,6 +13,8 @@
   - `jvmOptions = "-XX:+UnlockExperimentalVMOptions -XX:+UseZGC -XX:+ZGenerational"`
   - `noOptimizingJVMOptions = true`
 - 使用 HMCL 3.16.4 导入后会自动启用 ZGC，无需手动填写 JVM 参数
+  - HMCL 3.16.4 下载：https://github.com/HMCL-dev/HMCL/releases/tag/v3.16.4
+  - 不要用 3.18.0.370 预发布版导入本包
 - 手动安装包同步包含 `.hmcl` 配置
 - 客户端 17 个模组和服务端核心配置保持不变
 
